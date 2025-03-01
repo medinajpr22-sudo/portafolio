@@ -1,0 +1,78 @@
+---
+import { Icon } from "astro-icon/components";
+import ContentSection from "~/components/content-section.astro";
+---
+
+<ContentSection title="Contactos" id="contactos">
+  <Fragment slot="lead">
+    ¿Tienes alguna pregunta o quieres trabajar conmigo? ¡No dudes en contactarme! Estoy disponible para colaborar en proyectos interesantes y responder cualquier consulta.
+  </Fragment>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+    <!-- Formulario de Contacto -->
+    <form class="space-y-4">
+      <div>
+        <label for="name" class="block text-sm font-medium text-default">Nombre</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          required
+          class="mt-1 block w-full px-4 py-2 border border-default rounded-lg bg-offset focus:ring-primary focus:border-primary"
+        />
+      </div>
+      <div>
+        <label for="email" class="block text-sm font-medium text-default">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          class="mt-1 block w-full px-4 py-2 border border-default rounded-lg bg-offset focus:ring-primary focus:border-primary"
+        />
+      </div>
+      <div>
+        <label for="message" class="block text-sm font-medium text-default">Mensaje</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          required
+          class="mt-1 block w-full px-4 py-2 border border-default rounded-lg bg-offset focus:ring-primary focus:border-primary"
+        ></textarea>
+      </div>
+      <button
+        type="submit"
+        class="w-full px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary-dark transition-colors"
+      >
+        Enviar Mensaje
+      </button>
+    </form>
+
+    <!-- Información de Contacto -->
+    <div class="space-y-6">
+      <div class="flex items-center space-x-4">
+        <Icon name="mdi:email" class="size-6 text-primary" />
+        <a href="mailto:pablo20.estudio@gmail.com" class="text-default hover:text-primary transition-colors">
+          pablo20.estudio@gmail.com
+        </a>
+      </div>
+      <div class="flex items-center space-x-4">
+        <Icon name="mdi:github" class="size-6 text-primary" />
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="text-default hover:text-primary transition-colors">
+          GitHub
+        </a>
+      </div>
+      <div class="flex items-center space-x-4">
+        <Icon name="mdi:linkedin" class="size-6 text-primary" />
+        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="text-default hover:text-primary transition-colors">
+          LinkedIn
+        </a>
+      </div>
+      <div class="flex items-center space-x-4">
+        <Icon name="mdi:map-marker" class="size-6 text-primary" />
+        <p class="text-default">Colombia</p>
+      </div>
+    </div>
+  </div>
+</ContentSection>

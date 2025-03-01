@@ -1,0 +1,78 @@
+---
+import { Icon } from "astro-icon/components";
+import ContentSection from "~/components/content-section.astro";
+import type { FeatureItem } from "~/types";
+
+import { Image } from "astro:assets";
+import imgAngular from "~/assets/img/angular.jpg";
+import imgLaravel from "~/assets/img/laravel.jpg";
+import imgNest from "~/assets/img/nest.jpg";
+
+const features: Array<FeatureItem> = [
+  {
+    title: "Sistema de Reservas y Prestamos para equipos",
+    link:
+      "//transporty.sidicc.com/",
+    icon: "mdi:handshake",
+    image: imgLaravel
+    
+  },
+  {
+    title: "API RESTful para Gestión de Contenido web",
+    link:
+      "https://web-sena-tecnoparque.vercel.app/",
+    icon: "mdi:feather",
+    image: imgAngular
+  },
+  {
+    title: "Aplicación de Productos",
+    link:
+      "https://github.com/Nest-Microservices-dev-juan-pablo/products-microservices.git",
+    icon: "mdi:directions-fork",
+    image: imgNest
+  },
+  {
+    title: "API RESTful para store online",
+    link:
+      "//transporty.sidicc.com/",
+    icon: "mdi:graph",
+    image: imgAngular
+  },
+  
+
+];
+---
+
+<ContentSection title="Mis Proyectos" id="mis-proyectos">
+  <Fragment slot="lead">
+    Durante mis dos años como programador, me he enfocado principalmente en el <span class="text-primary">desarrollo de backend</span>, aunque también he adquirido experiencia en <span class="text-primary">frontend</span>, descubriendo una facilidad para trabajar con interfaces, componentes y servicios. He trabajado en aplicaciones robustas y escalables. A continuación, algunos de los proyectos en los que he participado.
+  </Fragment>
+  <ul class="grid max-w-6xl grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    {
+      features.map(({ title, link, icon, image }) => (
+        <li class="flex flex-col items-center gap-4 border border-default bg-offset p-6">
+          <div class="size-16 rounded-full border-2 border-current p-3">
+            <Icon name={icon} class="size-full" />
+          </div>
+          <Image
+            src={image}
+            widths={[450, 800, 1200]}
+            sizes="100vw"
+            alt={title}
+            class="w-32 h-32 object-cover rounded-full"
+          />
+          <p class="text-center font-extrabold text-xl">{title}</p>
+          <a
+            href={link}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-4 inline-block bg-primary text-white px-4 py-2 rounded hover:bg-primary-dark transition-colors"
+          >
+            Visitar página
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</ContentSection>
+

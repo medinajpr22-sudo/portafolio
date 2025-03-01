@@ -1,0 +1,78 @@
+---
+import CompatibilityList from "~/components/compatibility-list.astro";
+import ContentSection from "~/components/content-section.astro";
+import type { CompatibilityItem } from "~/types";
+
+import img1 from "~/assets/img/metodologiaCacao/20240611_093944.jpg";
+import img2 from "~/assets/img/metodologiaCacao/20240622_073415.jpg";
+import img3 from "~/assets/img/metodologiaCacao/20240622_074254.jpg";
+import img4 from "~/assets/img/metodologiaCacao/20240622_081220.jpg";
+
+
+import img5 from "~/assets/img/metodologiaCafe/20240612_085524.jpg";
+import img6 from "~/assets/img/metodologiaCafe/20240612_162008.jpg";
+import img7 from "~/assets/img/metodologiaCafe/20240613_181841.jpg";
+import img8 from "~/assets/img/metodologiaCafe/20240620_073643.jpg";
+
+const frameworks: Array<CompatibilityItem> = [
+  {
+    title: "React",
+    image: img1,
+  },
+  {
+    title: "Preact",
+    image: img2,
+  },
+  {
+    title: "Svelte",
+    image: img3,
+  },
+  {
+    title: "Vue",
+    image: img4,
+  },
+];
+
+// Modifica la estructura de platforms
+const platforms: Array<CompatibilityItem> = [
+  {
+    title: "Cacao",
+    image: img5,
+  },
+  {
+    title: "Vercel",
+    image: img6,
+  },
+  {
+    title: "Cloudflare",
+    image: img7,
+  },
+  {
+    title: "Render",
+    image: img8,
+  },
+];
+---
+
+<ContentSection title="Metodología" id="Metodología">
+  <Fragment slot="lead">
+    En el proyecto de investigación aplicada sobre el fomento de la innovación y desarrollo tecnológico sobre el uso de microorganismos en los procesos de fermentación, se estableció un testigo y seis tratamientos con el uso de dos levaduras para cacao. En cuanto a café, se desarrollaron dos testigos y cuatro tratamientos con la adición de dos levaduras de café. Estos microorganismos 
+     <span class="text-primary">(levaduras)</span>
+    fueron desarrollados por la empresa Lallemand Inc
+
+    Los procesos iniciaron con la cosecha que realizaron los productores. En cacao, se seleccionaron mazorcas sin afectación de plagas y enfermedades, así como sus granos durante el desgrane. En la poscosecha en café, se realizó la selección de cereza de acuerdo al rango de maduración en la escala de maduro pinto hasta sobre maduro en un 
+   
+    <span class="text-primary"> 5%.</span>
+  </Fragment>
+  <CompatibilityList
+    items={frameworks}
+    title="Frameworks"
+    
+  />
+  <CompatibilityList
+
+    items={platforms}
+    title="Platforms"
+    
+  />
+</ContentSection>
