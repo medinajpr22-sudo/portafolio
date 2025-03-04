@@ -3,76 +3,73 @@ import CompatibilityList from "~/components/compatibility-list.astro";
 import ContentSection from "~/components/content-section.astro";
 import type { CompatibilityItem } from "~/types";
 
-import img1 from "~/assets/img/metodologiaCacao/20240611_093944.jpg";
-import img2 from "~/assets/img/metodologiaCacao/20240622_073415.jpg";
-import img3 from "~/assets/img/metodologiaCacao/20240622_074254.jpg";
-import img4 from "~/assets/img/metodologiaCacao/20240622_081220.jpg";
-
-
-import img5 from "~/assets/img/metodologiaCafe/20240612_085524.jpg";
-import img6 from "~/assets/img/metodologiaCafe/20240612_162008.jpg";
-import img7 from "~/assets/img/metodologiaCafe/20240613_181841.jpg";
-import img8 from "~/assets/img/metodologiaCafe/20240620_073643.jpg";
-
 const frameworks: Array<CompatibilityItem> = [
   {
     title: "React",
-    image: img1,
-  },
-  {
-    title: "Preact",
-    image: img2,
-  },
-  {
-    title: "Svelte",
-    image: img3,
+    icon: "mdi:react",
+    color: "bg-blue-100 group-hover:text-blue-500", // Clases de Tailwind
   },
   {
     title: "Vue",
-    image: img4,
+    icon: "mdi:vuejs",
+    color: "bg-green-100 group-hover:text-green-500", // Clases de Tailwind
+  },
+  {
+    title: "Angular",
+    icon: "mdi:angular",
+    color: "bg-red-100 group-hover:text-red-500", // Clases de Tailwind
+  },
+  {
+    title: "Astro",
+    icon: "mdi:rocket-launch",
+    color: "bg-orange-100 group-hover:text-orange-600", // Clases de Tailwind
+  },
+  {
+    title: "Next.js",
+    icon: "mdi:vuejs",
+    color: "bg-black-100 group-hover:text-black-600", // Clases de Tailwind
   },
 ];
 
-// Modifica la estructura de platforms
 const platforms: Array<CompatibilityItem> = [
   {
-    title: "Cacao",
-    image: img5,
+    title: "Laravel",
+    icon: "mdi:laravel",
+    color: "bg-red-100 group-hover:text-red-600", // Clases de Tailwind
   },
   {
-    title: "Vercel",
-    image: img6,
+    title: "Nest.js",
+    icon: "mdi:nodejs",
+    color: "bg-red-100 group-hover:text-red-500", // Clases de Tailwind
   },
   {
-    title: "Cloudflare",
-    image: img7,
+    title: "AWS",
+    icon: "mdi:aws",
+    color: "bg-yellow-100 group-hover:text-yellow-500", // Clases de Tailwind
   },
   {
-    title: "Render",
-    image: img8,
+    title: "TypeScript",
+    icon: "mdi:language-typescript",
+    color: "bg-blue-100 group-hover:text-blue-500", // Clases de Tailwind
+  },
+  {
+    title: "PHP",
+    icon: "mdi:language-php",
+    color: "bg-purple-100 group-hover:text-purple-500", // Clases de Tailwind
+  },
+  {
+    title: "PostgreSQL",
+    icon: "mdi:database",
+    color: "bg-green-100 group-hover:text-green-500", // Clases de Tailwind
   },
 ];
 ---
 
-<ContentSection title="Metodología" id="Metodología">
-  <Fragment slot="lead">
-    En el proyecto de investigación aplicada sobre el fomento de la innovación y desarrollo tecnológico sobre el uso de microorganismos en los procesos de fermentación, se estableció un testigo y seis tratamientos con el uso de dos levaduras para cacao. En cuanto a café, se desarrollaron dos testigos y cuatro tratamientos con la adición de dos levaduras de café. Estos microorganismos 
-     <span class="text-primary">(levaduras)</span>
-    fueron desarrollados por la empresa Lallemand Inc
-
-    Los procesos iniciaron con la cosecha que realizaron los productores. En cacao, se seleccionaron mazorcas sin afectación de plagas y enfermedades, así como sus granos durante el desgrane. En la poscosecha en café, se realizó la selección de cereza de acuerdo al rango de maduración en la escala de maduro pinto hasta sobre maduro en un 
-   
+<ContentSection title="Habilidades" id="skils">
+  <!-- <Fragment slot="lead">
+    Hola <span class="text-primary">(Juan)</span> Pablo,
     <span class="text-primary"> 5%.</span>
-  </Fragment>
-  <CompatibilityList
-    items={frameworks}
-    title="Frameworks"
-    
-  />
-  <CompatibilityList
-
-    items={platforms}
-    title="Platforms"
-    
-  />
+  </Fragment> -->
+  <CompatibilityList items={frameworks} title="Frontend" />
+  <CompatibilityList items={platforms} title="Backend" />
 </ContentSection>

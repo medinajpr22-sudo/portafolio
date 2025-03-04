@@ -1,6 +1,7 @@
 export interface CompatibilityItem {
   title: string;
-  image: ImageMetadata;
+  icon: string;
+  color: string;
 }
 
 export interface FeatureItem {
