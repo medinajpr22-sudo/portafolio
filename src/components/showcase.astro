@@ -6,7 +6,7 @@ import photoPRofile from "~/assets/juan_resultado.webp";
 
 <ContentSection title="perfil Creado Por" id="profile">
   <div class="flex justify-center">
-    <div class="max-w-md bg-white border border-default rounded-lg shadow-md p-8 text-center">
+    <div class="max-w-md  border border-default bg-offset rounded-lg shadow-md p-8 text-center">
       <Image
         src={photoPRofile}
         widths={[300, 600]}
@@ -14,14 +14,20 @@ import photoPRofile from "~/assets/juan_resultado.webp";
         alt="Juan Pablo Ramos"
         class="w-48 h-48 object-cover rounded-full mx-auto mb-6"
       />
-      <h3 class="text-2xl font-bold">Juan Pablo Ramos</h3>
-      <p class="text-gray-600 text-lg mt-2">Desarrollador Full Stack Junior</p>
+      <Fragment slot="lead">
+        <h3 class="text-2xl font-bold">
+          Juan Pablo Ramos 
+        </h3>
+        
+        </Fragment>
+     
+      <p class="text-lg mt-2">Desarrollador Full Stack Junior</p>
       <div class="mt-6 space-x-4">
         <a
           href="https://github.com"
           target="_blank"
           rel="noopener noreferrer"
-          class="text-primary hover:text-primary-dark transition-colors text-lg"
+          class="text-primary hover:text-primary-dark dark:text-blue-400 dark:hover:text-blue-300 transition-colors text-lg"
         >
           GitHub
         </a>
@@ -29,13 +35,13 @@ import photoPRofile from "~/assets/juan_resultado.webp";
           href="https://linkedin.com/"
           target="_blank"
           rel="noopener noreferrer"
-          class="text-primary hover:text-primary-dark transition-colors text-lg"
+          class="text-primary hover:text-primary-dark dark:text-blue-400 dark:hover:text-blue-300 transition-colors text-lg"
         >
           LinkedIn
         </a>
         <a
-          href="pablo20.estudio:@gmail.com"
-          class="text-primary hover:text-primary-dark transition-colors text-lg"
+          href="medinajpr22@gmail.com"
+          class="text-primary hover:text-primary-dark dark:text-blue-400 dark:hover:text-blue-300 transition-colors text-lg"
         >
           Email
         </a>

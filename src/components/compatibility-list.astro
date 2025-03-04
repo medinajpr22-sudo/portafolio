@@ -23,11 +23,11 @@ const { items, title } = Astro.props;
         items.map((item) => (
           <li>
             <div
-              class={`group flex flex-col items-center gap-2 rounded-lg p-3 transition-colors duration-300 ${item.color}`}
+              class={`group flex flex-col items-center gap-2 rounded-lg p-3  duration-300 ${item.color}`}
             >
               <Icon
                 name={item.icon}
-                class="h-12 w-12 transition-colors duration-300 hover:text-blue-500"
+                class="h-12 w-12 transition-colors duration-300"
               />
               <span class="text-center">{item.title}</span>
             </div>
