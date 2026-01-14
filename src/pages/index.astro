@@ -43,7 +43,7 @@ const description =
         document.documentElement.dataset.theme = themeSaved;
       } else {
         const prefersDark = window.matchMedia(
-          "(prefers-color-scheme: dark)",
+          "(prefers-color-scheme: dark)"
         ).matches;
         document.documentElement.dataset.theme = prefersDark ? "dark" : "light";
       }
@@ -66,11 +66,9 @@ const description =
     <Splash />
     <div class="space-y-24 px-8 py-32">
       <Intro />
-      <IntroMetology />
-      <Features />
       <Compatibility />
-       
-     <Showcase /> 
+      <Features />
+      <Showcase />
     </div>
     <Footer />
   </body>

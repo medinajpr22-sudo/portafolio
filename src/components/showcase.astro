@@ -6,28 +6,27 @@ import photoPRofile from "~/assets/juan_resultado.webp";
 
 <ContentSection title="perfil Creado Por" id="profile">
   <div class="flex justify-center">
-    <div class="max-w-md  border border-default bg-offset rounded-lg shadow-md p-8 text-center">
+    <div
+      class="max-w-md rounded-lg border border-default bg-offset p-8 text-center shadow-md"
+    >
       <Image
         src={photoPRofile}
         widths={[300, 600]}
         sizes="100vw"
         alt="Juan Pablo Ramos"
-        class="w-48 h-48 object-cover rounded-full mx-auto mb-6"
+        class="mx-auto mb-6 h-48 w-48 rounded-full object-cover"
       />
       <Fragment slot="lead">
-        <h3 class="text-2xl font-bold">
-          Juan Pablo Ramos 
-        </h3>
-        
-        </Fragment>
-     
-      <p class="text-lg mt-2">Desarrollador Full Stack Junior</p>
+        <h3 class="font-bold text-2xl">Juan Pablo Ramos</h3>
+      </Fragment>
+
+      <p class="mt-2 text-lg">Desarrollador Full Stack Semi Senior</p>
       <div class="mt-6 space-x-4">
         <a
           href="https://github.com"
           target="_blank"
           rel="noopener noreferrer"
-          class="text-primary hover:text-primary-dark dark:text-blue-400 dark:hover:text-blue-300 transition-colors text-lg"
+          class="hover:text-primary-dark text-primary transition-colors text-lg dark:text-blue-400 dark:hover:text-blue-300"
         >
           GitHub
         </a>
@@ -35,13 +34,13 @@ import photoPRofile from "~/assets/juan_resultado.webp";
           href="https://linkedin.com/"
           target="_blank"
           rel="noopener noreferrer"
-          class="text-primary hover:text-primary-dark dark:text-blue-400 dark:hover:text-blue-300 transition-colors text-lg"
+          class="hover:text-primary-dark text-primary transition-colors text-lg dark:text-blue-400 dark:hover:text-blue-300"
         >
           LinkedIn
         </a>
         <a
-          href="medinajpr22@gmail.com"
-          class="text-primary hover:text-primary-dark dark:text-blue-400 dark:hover:text-blue-300 transition-colors text-lg"
+          href="mailto:medinajpr22@gmail.com"
+          class="hover:text-primary-dark text-primary transition-colors text-lg dark:text-blue-400 dark:hover:text-blue-300"
         >
           Email
         </a>

@@ -22,10 +22,19 @@ const sizes = "(min-width: 640px) 42vw, 67vw";
     >
       <!-- <Icon name="logomark" class="size-20 text-white md:size-32" /> -->
       <div
-        class="gradient-text text-center font-extrabold tracking-tighter text-4xl md:text-6xl"
+        class="gradient-text animate-fade-in text-center font-extrabold tracking-tighter text-5xl md:text-7xl lg:text-8xl"
       >
-       Juan Pablo 
-        <br />  Desarrollador Full Stack Junior
+        Juan Pablo
+      </div>
+      <div
+        class="mt-4 text-center font-semibold tracking-wide text-white text-xl md:text-2xl lg:text-3xl"
+      >
+        Desarrollador Full Stack Semi Senior
+      </div>
+      <div
+        class="mt-2 max-w-md text-center font-light text-cyan-300 text-sm md:text-base lg:text-lg"
+      >
+        Creando experiencias web modernas y escalables
       </div>
     </h2>
     <div
@@ -63,6 +72,21 @@ const sizes = "(min-width: 640px) 42vw, 67vw";
     }
   }
 
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 1s ease-out;
+  }
+
   #astronaut {
     animation: float linear 2.5s infinite alternate;
   }
@@ -78,6 +102,10 @@ const sizes = "(min-width: 640px) 42vw, 67vw";
 
     #splash-bg-fallback {
       @apply block;
+    }
+
+    .animate-fade-in {
+      animation: none;
     }
   }
 </style>

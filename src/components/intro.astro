@@ -3,14 +3,26 @@ import { Icon } from "astro-icon/components";
 import ContentSection from "~/components/content-section.astro";
 ---
 
-<ContentSection title="Descripción" id="description">
-  
+<ContentSection title="Sobre Mí" id="description">
   <Fragment slot="lead">
-    Desarrollador Full Stack Junior con experiencia en 
-    <span class="text-primary">PHP, JavaScript, Laravel, Nest.js, Vue, Angular y Astro</span>
-    Apasionado por crear soluciones tecnológicas eficientes y escalables, con un enfoque en la arquitectura de software y el desarrollo de microservicios.
-    <span class="text-primary">Mi objetivo es seguir creciendo como desarrollador, contribuyendo a proyectos desafiantes y aprendiendo nuevas tecnologías para mejorar continuamente mis habilidades.</span>
-    Durante los últimos dos años, he trabajado en proyectos que involucran la creación de APIs RESTful, aplicaciones web modernas y la integración de diversas bases de datos. Mi experiencia incluye el uso de frameworks como Laravel para aplicaciones monolíticas y microservicios, así como Nest.js para construir APIs robustas con Prisma.
+    Desarrollador Full Stack Semi Senior especializado en crear
+    <span class="text-primary">soluciones web modernas y escalables.</span>
+    Domino tecnologías como <span class="text-primary"
+      >Laravel, Nest.js, Vue, Angular y Next.js</span
+    >, con enfoque en arquitectura de microservicios y APIs RESTful.
   </Fragment>
-  
+
+  <div slot="content" class="mt-8 space-y-4 text-lg">
+    <p>
+      💻 <strong>Backend:</strong> PHP, JavaScript/TypeScript, Laravel, Nest.js,
+      Prisma
+    </p>
+    <p>
+      🎨 <strong>Frontend:</strong> Vue, Angular, Next.js, Astro
+    </p>
+    <p>
+      🚀 <strong>Especialidad:</strong> APIs RESTful, Microservicios, Bases de datos
+      SQL/NoSQL
+    </p>
+  </div>
 </ContentSection>

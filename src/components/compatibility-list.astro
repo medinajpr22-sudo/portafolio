@@ -15,15 +15,15 @@ const { items, title } = Astro.props;
     <h3
       class="absolute right-4 top-0 -translate-y-1/2 rounded-full border border-current bg-default px-4 py-1 uppercase tracking-tight text-xs"
     >
-       {title }
+      {title}
     </h3>
 
     <ul class="grid grid-cols-2 gap-8 sm:grid-cols-3 md:grid-cols-6">
       {
-        items.map((item) => (
-          <li>
+        items.map((item, index) => (
+          <li class="skill-item" style={`animation-delay: ${index * 0.1}s`}>
             <div
-              class={`group flex flex-col items-center gap-2 rounded-lg p-3  duration-300 ${item.color}`}
+              class={`group flex flex-col items-center gap-2 rounded-lg p-3 transition-all duration-300 ${item.color}`}
             >
               <Icon
                 name={item.icon}
@@ -37,3 +37,26 @@ const { items, title } = Astro.props;
     </ul>
   </div>
 </div>
+
+<style>
+  .skill-item {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s ease-out forwards;
+  }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .skill-item {
+      animation: none;
+      opacity: 1;
+      transform: none;
+    }
+  }
+</style>
